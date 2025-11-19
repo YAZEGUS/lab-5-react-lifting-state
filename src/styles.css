@@ -1,0 +1,106 @@
+:root {
+  --bg-color: #121212;
+  --card-bg: #1e1e1e;
+  --text-main: #e0e0e0;
+  --accent: #646cff;
+  --accent-hover: #535bf2;
+  --border: #333;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.dashboard {
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.app-header {
+  background-color: #252525;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 { margin: 0; font-size: 1.5rem; }
+.app-header p { margin: 5px 0 0; opacity: 0.7; font-size: 0.9rem; }
+
+.content-wrapper { padding: 30px; }
+
+/* Selector Styles */
+.selector-container label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #aaa;
+}
+
+.button-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+button {
+  padding: 12px;
+  background-color: #333;
+  border: 1px solid transparent;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+button:hover { background-color: #444; }
+
+button.active {
+  background-color: var(--accent);
+  border-color: var(--accent-hover);
+  font-weight: bold;
+  transform: scale(1.02);
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--border);
+  margin: 25px 0;
+}
+
+/* Display Styles */
+.message-card {
+  text-align: center;
+}
+
+.message-card h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--accent);
+}
+
+.description { font-size: 1.1rem; line-height: 1.5; }
+
+.quote-box {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+  font-style: italic;
+}
