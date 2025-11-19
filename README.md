@@ -1,16 +1,28 @@
-# React + Vite
+# Лабораторна робота №5: Композиція компонентів і підйом стану (Lifting State Up)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📝 Опис проєкту
+Цей проєкт є React-застосунком для перемикання мови інтерфейсу. Він демонструє патерн **"Підйом стану" (Lifting State Up)**, де стан обраної мови зберігається у спільному батьківському компоненті та передається дочірнім компонентам для відображення та керування.
 
-Currently, two official plugins are available:
+### ✅ Реалізований функціонал (Варіант: Селектор мови)
+1.  **LanguageSelector (Component A):** Дозволяє користувачеві обирати мову зі списку (UA, EN, DE, JP).
+2.  **MessageDisplay (Component B):** Відображає контент (привітання, опис, цитату) відповідно до обраної мови.
+3.  **LanguageDashboard (Parent):** Керує станом `language` та синхронізує роботу дочірніх компонентів.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🧱 Структура компонентів
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `src/components/LanguageDashboard.jsx` — Головний контейнер, містить `useState`.
+- `src/components/LanguageSelector.jsx` — Компонент вибору, приймає `onLanguageChange`.
+- `src/components/MessageDisplay.jsx` — Компонент відображення, приймає `language`.
+- `src/components/Header.jsx` — Компонент заголовка.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📷 Скріншоти роботи
+
+<img width="889" height="687" alt="image" src="https://github.com/user-attachments/assets/338326f7-f3b1-4162-95fa-48722f3c83a1" />
+<img width="1000" height="742" alt="image" src="https://github.com/user-attachments/assets/adeb8f1f-ab3d-4527-bf6a-87aab436b13d" />
+
+
+---
